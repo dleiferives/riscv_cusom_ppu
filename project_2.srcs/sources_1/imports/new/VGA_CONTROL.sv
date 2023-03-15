@@ -329,7 +329,7 @@ module PictureProccessingUnit(
                     end
                 end
                SPRITE_PQ_VALID: begin
-                    if (($signed(sprite[22:14]) <= y) && (($signed(sprite[22:14]+ 8) ) >= y)) begin
+                    if (($signed(sprite[22:14]) <= y) && (($signed(sprite[22:14]+ 8) ) > y)) begin
                         // sprite is valid
                         // clamp the values to make life nice
                         y_clamp = ($signed(sprite[22:14]) >= 0) ? $signed(sprite[22:14]) : 0;
@@ -359,10 +359,10 @@ module PictureProccessingUnit(
                    // then adding the y value to get the proper line of memory needed. and then splitting by the parity of the height
                    // the parity of the height determines if it is the front or the back of the address where the current line of the tile is held
                    // this happens since each horizontal strip is held in 16 bits (8*2 bits) since 2 bits is the size of the color determination
-                   sprite_tile_data <= (y_clamp[0] == 1'b0) ? vram[VRAM_OFFSET_TILE_ID+(VRAM_SCALAR_TILE_ID*sprite_pq_tile_id)+((y-y_clamp-1)>>1)][31:16]:
+                   sprite_tile_data <= (((y-y_clamp) & 1) == 0) ? vram[VRAM_OFFSET_TILE_ID+(VRAM_SCALAR_TILE_ID*sprite_pq_tile_id)+((y-y_clamp)>>1)][31:16]:
                                                               vram[VRAM_OFFSET_TILE_ID+(VRAM_SCALAR_TILE_ID*sprite_pq_tile_id)+((y-y_clamp-1)>>1)][15:0];
                                                               SPRITE_PQ_FSM_NS <= SPRITE_PQ_BUFFER_SET;
-                   if ((y-y_clamp) > 6)
+                   if ((y-y_clamp) == 8)
                    begin 
                     $display("POOP");
                    end
