@@ -1,0 +1,4 @@
+vhdl xil_defaultlib  \
+"../../../../project_2.gen/sources_1/ip/ALU_DIV_GEN/sim/ALU_DIV_GEN.vhd" \
+
+nosort

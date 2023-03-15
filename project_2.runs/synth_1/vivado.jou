@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Tue Mar 14 22:59:36 2023
+# Process ID: 27096
+# Current directory: C:/school/CPE/233/project_2/project_2.runs/synth_1
+# Command line: vivado.exe -log OTTER_Wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source OTTER_Wrapper.tcl
+# Log file: C:/school/CPE/233/project_2/project_2.runs/synth_1/OTTER_Wrapper.vds
+# Journal file: C:/school/CPE/233/project_2/project_2.runs/synth_1\vivado.jou
+# Running On: LAPTOP-KVL0LJ9D, OS: Windows, CPU Frequency: 2592 MHz, CPU Physical cores: 6, Host memory: 68446 MB
+#-----------------------------------------------------------
+source OTTER_Wrapper.tcl -notrace

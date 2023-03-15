@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Wed Mar  1 12:48:07 2023
+# Process ID: 620
+# Current directory: C:/school/CPE/233/project_2/project_2.runs/ALU_DIV_GEN_synth_1
+# Command line: vivado.exe -log ALU_DIV_GEN.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ALU_DIV_GEN.tcl
+# Log file: C:/school/CPE/233/project_2/project_2.runs/ALU_DIV_GEN_synth_1/ALU_DIV_GEN.vds
+# Journal file: C:/school/CPE/233/project_2/project_2.runs/ALU_DIV_GEN_synth_1\vivado.jou
+# Running On: LAPTOP-KVL0LJ9D, OS: Windows, CPU Frequency: 2592 MHz, CPU Physical cores: 6, Host memory: 68446 MB
+#-----------------------------------------------------------
+source ALU_DIV_GEN.tcl -notrace
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP ALU_DIV_GEN, cache-ID = cb63e27ba16a0241.
+INFO: [Common 17-206] Exiting Vivado at Wed Mar  1 12:48:25 2023...

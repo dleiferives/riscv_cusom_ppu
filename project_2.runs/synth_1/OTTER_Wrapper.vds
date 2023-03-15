@@ -1,0 +1,506 @@
+#-----------------------------------------------------------
+# Vivado v2022.1 (64-bit)
+# SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
+# IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
+# Start of session at: Tue Mar 14 22:59:36 2023
+# Process ID: 27096
+# Current directory: C:/school/CPE/233/project_2/project_2.runs/synth_1
+# Command line: vivado.exe -log OTTER_Wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source OTTER_Wrapper.tcl
+# Log file: C:/school/CPE/233/project_2/project_2.runs/synth_1/OTTER_Wrapper.vds
+# Journal file: C:/school/CPE/233/project_2/project_2.runs/synth_1\vivado.jou
+# Running On: LAPTOP-KVL0LJ9D, OS: Windows, CPU Frequency: 2592 MHz, CPU Physical cores: 6, Host memory: 68446 MB
+#-----------------------------------------------------------
+source OTTER_Wrapper.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental C:/school/CPE/233/project_2/project_2.srcs/utils_1/imports/synth_1/IMMED_GEN.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/school/CPE/233/project_2/project_2.srcs/utils_1/imports/synth_1/IMMED_GEN.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top OTTER_Wrapper -part xc7a35ticpg236-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticpg236-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 11356
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 1635.219 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'OTTER_Wrapper' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/OTTER_Wrapper_v1_02.sv:31]
+INFO: [Synth 8-6157] synthesizing module 'OTTER_MCU' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:24]
+INFO: [Synth 8-6157] synthesizing module 'ControlAndStatusRegisters' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CSR.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'ControlAndStatusRegisters' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CSR.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'RegisterFile' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/REG_FILE.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'RegisterFile' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/REG_FILE.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'ProgramCounter' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/PROGRAM_COUNTER.sv:74]
+INFO: [Synth 8-6157] synthesizing module 'PcMux61' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/PROGRAM_COUNTER.sv:22]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/PROGRAM_COUNTER.sv:36]
+INFO: [Synth 8-6155] done synthesizing module 'PcMux61' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/PROGRAM_COUNTER.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'PcRegister' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/PROGRAM_COUNTER.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'PcRegister' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/PROGRAM_COUNTER.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'ProgramCounter' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/PROGRAM_COUNTER.sv:74]
+INFO: [Synth 8-6157] synthesizing module 'MEMORY' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MEMORY.sv:48]
+INFO: [Synth 8-3876] $readmem data file 'inter_mem.mem' is read successfully [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MEMORY.sv:73]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MEMORY.sv:95]
+INFO: [Synth 8-6155] done synthesizing module 'MEMORY' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MEMORY.sv:48]
+INFO: [Synth 8-6157] synthesizing module 'ImmediateGenerator' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/IMMED_GEN.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'ImmediateGenerator' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/IMMED_GEN.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'ControlUnitDecoder' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CU.sv:13]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CU.sv:133]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CU.sv:215]
+INFO: [Synth 8-6155] done synthesizing module 'ControlUnitDecoder' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CU.sv:13]
+INFO: [Synth 8-6157] synthesizing module 'ControlUnitFSM' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CU.sv:394]
+INFO: [Synth 8-6155] done synthesizing module 'ControlUnitFSM' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CU.sv:394]
+INFO: [Synth 8-6157] synthesizing module 'BranchAddressGenerator' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/BRANCH.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'BranchAddressGenerator' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/BRANCH.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'BranchConditionGenerator' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/BRANCH.sv:34]
+INFO: [Synth 8-6155] done synthesizing module 'BranchConditionGenerator' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/BRANCH.sv:34]
+INFO: [Synth 8-6157] synthesizing module 'ArithmeticLogicUnit' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/ALU.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'ArithmeticLogicUnit' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/ALU.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'RegMux' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:404]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:415]
+INFO: [Synth 8-6155] done synthesizing module 'RegMux' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:404]
+INFO: [Synth 8-6157] synthesizing module 'AluSourceAMux' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:428]
+INFO: [Synth 8-6155] done synthesizing module 'AluSourceAMux' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:428]
+INFO: [Synth 8-6157] synthesizing module 'AluSourceBMux' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:449]
+INFO: [Synth 8-6155] done synthesizing module 'AluSourceBMux' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:449]
+INFO: [Synth 8-6155] done synthesizing module 'OTTER_MCU' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/MCU.sv:24]
+INFO: [Synth 8-6157] synthesizing module 'SevSegDisp' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/SevSegDisp.sv:21]
+INFO: [Synth 8-6157] synthesizing module 'BCD' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/BCD.sv:18]
+INFO: [Synth 8-6155] done synthesizing module 'BCD' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/BCD.sv:18]
+INFO: [Synth 8-6157] synthesizing module 'CathodeDriver' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CathodeDriver.sv:22]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CathodeDriver.sv:46]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CathodeDriver.sv:49]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CathodeDriver.sv:71]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CathodeDriver.sv:93]
+INFO: [Synth 8-226] default block is never used [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CathodeDriver.sv:115]
+INFO: [Synth 8-6155] done synthesizing module 'CathodeDriver' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/CathodeDriver.sv:22]
+INFO: [Synth 8-6155] done synthesizing module 'SevSegDisp' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/SevSegDisp.sv:21]
+INFO: [Synth 8-6157] synthesizing module 'debounce_one_shot' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/debounce_one_shot.sv:23]
+INFO: [Synth 8-6155] done synthesizing module 'debounce_one_shot' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/debounce_one_shot.sv:23]
+INFO: [Synth 8-6157] synthesizing module 'PictureProccessingUnit' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv:51]
+INFO: [Synth 8-3876] $readmem data file 'sprite_test_4.mem' is read successfully [C:/school/CPE/233/project_2/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv:83]
+INFO: [Synth 8-6157] synthesizing module 'VGA_CONTROL' [C:/school/CPE/233/project_2/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv:553]
+INFO: [Synth 8-6155] done synthesizing module 'VGA_CONTROL' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv:553]
+INFO: [Synth 8-6155] done synthesizing module 'PictureProccessingUnit' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv:51]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/OTTER_Wrapper_v1_02.sv:144]
+INFO: [Synth 8-6155] done synthesizing module 'OTTER_Wrapper' (0#1) [C:/school/CPE/233/project_2/project_2.srcs/sources_1/new/OTTER_Wrapper_v1_02.sv:31]
+WARNING: [Synth 8-6014] Unused sequential element temp_test_reg was removed.  [C:/school/CPE/233/project_2/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv:194]
+WARNING: [Synth 8-6014] Unused sequential element y_clamp_8_reg was removed.  [C:/school/CPE/233/project_2/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv:302]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1639.145 ; gain = 3.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1639.145 ; gain = 3.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1639.145 ; gain = 3.926
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.232 . Memory (MB): peak = 1639.145 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/school/CPE/233/Basys3_constraints.xdc]
+Finished Parsing XDC File [C:/school/CPE/233/Basys3_constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/school/CPE/233/Basys3_constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/OTTER_Wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/OTTER_Wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1731.891 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1731.891 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1731.891 ; gain = 96.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticpg236-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1731.891 ; gain = 96.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 1731.891 ; gain = 96.672
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'STATE_reg' in module 'ControlUnitFSM'
+INFO: [Synth 8-802] inferred FSM for state register 'PS_reg' in module 'debounce_one_shot'
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "MEMORY:/memory_reg"
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             CU_FSM_INIT |                              000 | 00000000000000000000000000000000
+            CU_FSM_FETCH |                              001 | 00000000000000000000000000000001
+             CU_FSM_EXEC |                              010 | 00000000000000000000000000000010
+        CU_FSM_WRITEBACK |                              011 | 00000000000000000000000000000100
+        CU_FSM_INTERRUPT |                              100 | 00000000000000000000000000000101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'STATE_reg' using encoding 'sequential' in module 'ControlUnitFSM'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 ST_init |                              000 | 00000000000000000000000000000000
+              ST_BTN_low |                              001 | 00000000000000000000000000000001
+      ST_BTN_low_to_high |                              010 | 00000000000000000000000000000010
+             ST_BTN_high |                              011 | 00000000000000000000000000000011
+      ST_BTN_high_to_low |                              100 | 00000000000000000000000000000100
+             ST_one_shot |                              101 | 00000000000000000000000000000101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'PS_reg' using encoding 'sequential' in module 'debounce_one_shot'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:20 ; elapsed = 00:00:20 . Memory (MB): peak = 1731.891 ; gain = 96.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   32 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 5     
+	   2 Input   20 Bit       Adders := 1     
+	   3 Input   16 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 9     
+	   2 Input    8 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 34    
+	   2 Input    3 Bit       Adders := 7     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	             1024 Bit    Registers := 4     
+	               48 Bit    Registers := 4     
+	               32 Bit    Registers := 12    
+	               16 Bit    Registers := 4     
+	               12 Bit    Registers := 1     
+	               10 Bit    Registers := 8     
+	                9 Bit    Registers := 2     
+	                8 Bit    Registers := 2     
+	                6 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                2 Bit    Registers := 3     
+	                1 Bit    Registers := 6     
++---RAMs : 
+	             512K Bit	(16384 X 32 bit)          RAMs := 1     
+	              16K Bit	(529 X 32 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input 1024 Bit        Muxes := 5     
+	   4 Input 1024 Bit        Muxes := 1     
+	   5 Input 1024 Bit        Muxes := 1     
+	   7 Input 1024 Bit        Muxes := 2     
+	   5 Input   48 Bit        Muxes := 1     
+	  18 Input   48 Bit        Muxes := 4     
+	   2 Input   32 Bit        Muxes := 15    
+	   7 Input   32 Bit        Muxes := 3     
+	   3 Input   32 Bit        Muxes := 1     
+	  17 Input   32 Bit        Muxes := 1     
+	   4 Input   32 Bit        Muxes := 3     
+	   9 Input   32 Bit        Muxes := 2     
+	  16 Input   32 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 5     
+	   3 Input   16 Bit        Muxes := 1     
+	   5 Input   12 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 5     
+	   4 Input   10 Bit        Muxes := 1     
+	   2 Input    9 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 4     
+	   7 Input    8 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 1     
+	  19 Input    8 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 43    
+	   4 Input    4 Bit        Muxes := 3     
+	   7 Input    4 Bit        Muxes := 1     
+	   3 Input    4 Bit        Muxes := 1     
+	  10 Input    4 Bit        Muxes := 1     
+	   8 Input    4 Bit        Muxes := 1     
+	  11 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 19    
+	   4 Input    3 Bit        Muxes := 2     
+	  11 Input    3 Bit        Muxes := 2     
+	  13 Input    3 Bit        Muxes := 1     
+	   5 Input    3 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 5     
+	   4 Input    2 Bit        Muxes := 1     
+	  11 Input    2 Bit        Muxes := 2     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 31    
+	   7 Input    1 Bit        Muxes := 8     
+	   4 Input    1 Bit        Muxes := 12    
+	   9 Input    1 Bit        Muxes := 1     
+	  11 Input    1 Bit        Muxes := 6     
+	   5 Input    1 Bit        Muxes := 9     
+	   6 Input    1 Bit        Muxes := 3     
+	   3 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+INFO: [Synth 8-7030] Implemented Non-Cascaded Block Ram (cascade_height = 1) of width 32 for RAM "i_0/CPU/OTTER_MEMORY/memory_reg"
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:01:56 ; elapsed = 00:01:57 . Memory (MB): peak = 1820.902 ; gain = 185.684
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+-------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object              | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|i_0/CPU     | OTTER_MEMORY/memory_reg | 16 K x 32(READ_FIRST)  | W | R | 16 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 16     | 
++------------+-------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++--------------+-----------------------------+-----------+----------------------+---------------------------------------------+
+|Module Name   | RTL Object                  | Inference | Size (Depth x Width) | Primitives                                  | 
++--------------+-----------------------------+-----------+----------------------+---------------------------------------------+
+|OTTER_Wrapper | vram_reg                    | Implied   | 1 K x 32             | RAM16X1D x 64 RAM128X1D x 128 RAM64M x 297  | 
+|i_0/CPU       | REG_FILE/register_table_reg | Implied   | 32 x 32              | RAM32M x 12                                 | 
++--------------+-----------------------------+-----------+----------------------+---------------------------------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:03 ; elapsed = 00:02:03 . Memory (MB): peak = 1820.902 ; gain = 185.684
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:15 ; elapsed = 00:03:16 . Memory (MB): peak = 1938.523 ; gain = 303.305
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+-------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object              | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+-------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|i_0/CPU     | OTTER_MEMORY/memory_reg | 16 K x 32(READ_FIRST)  | W | R | 16 K x 32(WRITE_FIRST) |   | R | Port A and B     | 0      | 16     | 
++------------+-------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++--------------+-----------------------------+-----------+----------------------+---------------------------------------------+
+|Module Name   | RTL Object                  | Inference | Size (Depth x Width) | Primitives                                  | 
++--------------+-----------------------------+-----------+----------------------+---------------------------------------------+
+|i_0/CPU       | REG_FILE/register_table_reg | Implied   | 32 x 32              | RAM32M x 12                                 | 
+|OTTER_Wrapper | vram_reg                    | Implied   | 1 K x 32             | RAM16X1D x 64 RAM128X1D x 128 RAM64M x 297  | 
++--------------+-----------------------------+-----------+----------------------+---------------------------------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_8 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_9 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_10 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_11 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_12 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_13 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_14 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance CPU/OTTER_MEMORY/memory_reg_bram_15 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:21 ; elapsed = 00:03:22 . Memory (MB): peak = 1956.609 ; gain = 321.391
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:27 ; elapsed = 00:03:28 . Memory (MB): peak = 1961.195 ; gain = 325.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:27 ; elapsed = 00:03:28 . Memory (MB): peak = 1961.195 ; gain = 325.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:28 ; elapsed = 00:03:29 . Memory (MB): peak = 1961.195 ; gain = 325.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:28 ; elapsed = 00:03:29 . Memory (MB): peak = 1961.195 ; gain = 325.977
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:30 ; elapsed = 00:03:30 . Memory (MB): peak = 1961.199 ; gain = 325.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:30 ; elapsed = 00:03:30 . Memory (MB): peak = 1961.199 ; gain = 325.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     2|
+|2     |CARRY4   |   100|
+|3     |LUT1     |    24|
+|4     |LUT2     |   413|
+|5     |LUT3     |  2222|
+|6     |LUT4     |   699|
+|7     |LUT5     |  1930|
+|8     |LUT6     |  4511|
+|9     |MUXF7    |   206|
+|10    |MUXF8    |    73|
+|11    |RAM16X1D |    26|
+|12    |RAM32M   |    10|
+|13    |RAM32X1D |     4|
+|14    |RAM64M   |   242|
+|15    |RAMB36E1 |    16|
+|17    |FDCE     |   164|
+|18    |FDPE     |    64|
+|19    |FDRE     |  4163|
+|20    |FDSE     |    10|
+|21    |IBUF     |    19|
+|22    |OBUF     |    42|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:30 ; elapsed = 00:03:31 . Memory (MB): peak = 1961.199 ; gain = 325.980
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:18 ; elapsed = 00:03:27 . Memory (MB): peak = 1961.199 ; gain = 233.234
+Synthesis Optimization Complete : Time (s): cpu = 00:03:30 ; elapsed = 00:03:31 . Memory (MB): peak = 1961.199 ; gain = 325.980
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.195 . Memory (MB): peak = 1966.445 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 677 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1968.523 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 282 instances were transformed.
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 26 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 10 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 4 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 242 instances
+
+Synth Design complete, checksum: d0b3c9b5
+INFO: [Common 17-83] Releasing license: Synthesis
+148 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:37 ; elapsed = 00:03:38 . Memory (MB): peak = 1968.523 ; gain = 333.305
+INFO: [Common 17-1381] The checkpoint 'C:/school/CPE/233/project_2/project_2.runs/synth_1/OTTER_Wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file OTTER_Wrapper_utilization_synth.rpt -pb OTTER_Wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Mar 14 23:03:24 2023...

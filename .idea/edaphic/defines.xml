@@ -1,0 +1,567 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SVCompilerDirectivesDefines">
+    <option name="defines">
+      <map>
+        <entry key="/VGA_CONTROL.sv">
+          <value>
+            <map>
+              <entry key="MMIO_PPU_REGIntellijIdeaRulezzz">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_REG_START">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="32'h2100_0000" />
+                      <option name="source" value="/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_REIntellijIdeaRulezzz">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_2.cache/ip/2022.1/c/b/cb63e27ba16a0241/ALU_DIV_GEN_sim_netlist.v">
+          <value>
+            <map>
+              <entry key="GLBL">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="607298" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.cache/ip/2022.1/c/b/cb63e27ba16a0241/ALU_DIV_GEN_sim_netlist.v" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_2.gen/sources_1/ip/ALU_DIV_GEN/ALU_DIV_GEN_sim_netlist.v">
+          <value>
+            <map>
+              <entry key="GLBL">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="597172" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.gen/sources_1/ip/ALU_DIV_GEN/ALU_DIV_GEN_sim_netlist.v" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_2.sim/sim_1/behav/xsim/glbl.v">
+          <value>
+            <map>
+              <entry key="GLBL">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="141" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.sim/sim_1/behav/xsim/glbl.v" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_2.srcs/sim_1/new/ALU_SIM.sv">
+          <value>
+            <map>
+              <entry key="ALU_RUN_TEST">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="480" />
+                      <option name="parameters">
+                        <list>
+                          <Parameter>
+                            <option name="name" value="FUN" />
+                          </Parameter>
+                          <Parameter>
+                            <option name="name" value="A" />
+                          </Parameter>
+                          <Parameter>
+                            <option name="name" value="B" />
+                          </Parameter>
+                        </list>
+                      </option>
+                      <option name="replacementList" value="srcA = A; srcB =B; alu_fun = FUN; #10;" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sim_1/new/ALU_SIM.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv">
+          <value>
+            <map>
+              <entry key="M">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MM">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMI">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_P">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PP">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_R">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_RE">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_REG">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_REG_">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_REG_S">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_REG_ST">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_REG_START">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="32'h2100_0000" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_RE_">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_V">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VR">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRA">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRAM">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRAM_">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRAM_S">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRAM_ST">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRAM_STA">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRAM_STAR">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+              <entry key="MMIO_PPU_VRAM_START">
+                <value>
+                  <list>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRAM_START" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRAM_STAR" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRAM_STA" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRAM_ST" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRAM_S" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRAM_" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRAM" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VRA" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_VR" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_V" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU_" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PPU" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_PP" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_P" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO_" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMIO" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MMI" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="MM" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="replacementList" value="M" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                    <Body>
+                      <option name="offset" value="1477" />
+                      <option name="source" value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+                    </Body>
+                  </list>
+                </value>
+              </entry>
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="dependencies">
+      <map>
+        <entry key="ALU_RUN_TEST">
+          <value>
+            <set>
+              <option value="$PROJECT_DIR$/project_2.srcs/sim_1/new/ALU_SIM.sv" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GLBL">
+          <value>
+            <set>
+              <option value="$PROJECT_DIR$/project_2.cache/ip/2022.1/c/b/cb63e27ba16a0241/ALU_DIV_GEN_sim_netlist.v" />
+              <option value="$PROJECT_DIR$/project_2.gen/sources_1/ip/ALU_DIV_GEN/ALU_DIV_GEN_sim_netlist.v" />
+              <option value="$PROJECT_DIR$/project_2.sim/sim_1/behav/xsim/glbl.v" />
+            </set>
+          </value>
+        </entry>
+        <entry key="d">
+          <value>
+            <set>
+              <option value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+            </set>
+          </value>
+        </entry>
+        <entry key="dIntellijIdeaRulezzz">
+          <value>
+            <set>
+              <option value="/VGA_CONTROL.sv" />
+            </set>
+          </value>
+        </entry>
+        <entry key="de">
+          <value>
+            <set>
+              <option value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+            </set>
+          </value>
+        </entry>
+        <entry key="deIntellijIdeaRulezzz">
+          <value>
+            <set>
+              <option value="/VGA_CONTROL.sv" />
+            </set>
+          </value>
+        </entry>
+        <entry key="def">
+          <value>
+            <set>
+              <option value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defi">
+          <value>
+            <set>
+              <option value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+            </set>
+          </value>
+        </entry>
+        <entry key="defin">
+          <value>
+            <set>
+              <option value="$PROJECT_DIR$/project_2.srcs/sources_1/imports/new/VGA_CONTROL.sv" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="status" value="NORMAL" />
+    <option name="version" value="798" />
+  </component>
+</project>
