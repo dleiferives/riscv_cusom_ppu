@@ -2,8 +2,8 @@
 # Vivado v2022.1 (64-bit)
 # SW Build 3526262 on Mon Apr 18 15:48:16 MDT 2022
 # IP Build 3524634 on Mon Apr 18 20:55:01 MDT 2022
-# Start of session at: Tue Mar 14 23:37:05 2023
-# Process ID: 31220
+# Start of session at: Wed Mar 15 00:17:30 2023
+# Process ID: 33520
 # Current directory: C:/school/CPE/233/project_2/project_2.runs/synth_1
 # Command line: vivado.exe -log OTTER_Wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source OTTER_Wrapper.tcl
 # Log file: C:/school/CPE/233/project_2/project_2.runs/synth_1/OTTER_Wrapper.vds

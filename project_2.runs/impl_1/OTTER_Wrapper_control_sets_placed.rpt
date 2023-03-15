@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
-| Date         : Tue Mar 14 23:41:51 2023
+| Date         : Wed Mar 15 00:22:26 2023
 | Host         : LAPTOP-KVL0LJ9D running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file OTTER_Wrapper_control_sets_placed.rpt
 | Design       : OTTER_Wrapper
@@ -23,11 +23,11 @@ Table of Contents
 +----------------------------------------------------------+-------+
 |                          Status                          | Count |
 +----------------------------------------------------------+-------+
-| Total control sets                                       |    64 |
-|    Minimum number of control sets                        |    64 |
+| Total control sets                                       |    69 |
+|    Minimum number of control sets                        |    69 |
 |    Addition due to synthesis replication                 |     0 |
 |    Addition due to physical synthesis replication        |     0 |
-| Unused register locations in slices containing registers |   160 |
+| Unused register locations in slices containing registers |   164 |
 +----------------------------------------------------------+-------+
 * Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
 ** Run report_qor_suggestions for automated merging and remapping suggestions
@@ -39,7 +39,7 @@ Table of Contents
 +--------------------+-------+
 |       Fanout       | Count |
 +--------------------+-------+
-| Total control sets |    64 |
+| Total control sets |    69 |
 | >= 0 to < 4        |     2 |
 | >= 4 to < 6        |     5 |
 | >= 6 to < 8        |     1 |
@@ -47,7 +47,7 @@ Table of Contents
 | >= 10 to < 12      |     2 |
 | >= 12 to < 14      |    20 |
 | >= 14 to < 16      |     1 |
-| >= 16              |    29 |
+| >= 16              |    34 |
 +--------------------+-------+
 * Control sets can be remapped at either synth_design or opt_design
 
@@ -58,12 +58,12 @@ Table of Contents
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
-| No           | No                    | No                     |              66 |           30 |
+| No           | No                    | No                     |              66 |           29 |
 | No           | No                    | Yes                    |               2 |            1 |
-| No           | Yes                   | No                     |              30 |           11 |
-| Yes          | No                    | No                     |            1114 |          451 |
-| Yes          | No                    | Yes                    |             226 |          103 |
-| Yes          | Yes                   | No                     |            2946 |         1105 |
+| No           | Yes                   | No                     |              30 |           10 |
+| Yes          | No                    | No                     |            1115 |          424 |
+| Yes          | No                    | Yes                    |             226 |           86 |
+| Yes          | Yes                   | No                     |            2957 |         1105 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -75,68 +75,73 @@ Table of Contents
 +-----------------------------+---------------------------------------------------+------------------------------------------+------------------+----------------+--------------+
 |  SSG_DISP/CathMod/s_clk_500 |                                                   | SSG_DISP/CathMod/r_disp_digit[0]_i_1_n_0 |                1 |              2 |         2.00 |
 |  SSG_DISP/CathMod/s_clk_500 |                                                   | SSG_DISP/CathMod/r_disp_digit[0]         |                1 |              2 |         2.00 |
-|  clk_50_BUFG                | CPU/OTTER_MEMORY/E[0]                             | CPU/OTTER_MEMORY/ioBuffer[15]_i_1_n_0    |                2 |              4 |         2.00 |
-|  clk_50_BUFG                | CPU/CU_FSM/fsm2mem_rd_en1                         |                                          |                4 |              4 |         1.00 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/BTNC_2                            | PPU/vga_control/BTNC_0                   |                2 |              4 |         2.00 |
 |  clk_50_BUFG                | CPU/OTTER_MEMORY/r_SSEG0                          | CPU/OTTER_MEMORY/LEDS[15]_i_3_0          |                1 |              4 |         4.00 |
+|  clk_50_BUFG                | CPU/CU_FSM/fsm2mem_rd_en1                         |                                          |                4 |              4 |         1.00 |
+|  clk_50_BUFG                | CPU/OTTER_MEMORY/E[0]                             | CPU/OTTER_MEMORY/ioBuffer[15]_i_1_n_0    |                2 |              4 |         2.00 |
 |  CLK_IBUF_BUFG              | PPU/vga_control/pq_data[0]                        | PPU/vga_control/BTNC                     |                1 |              4 |         4.00 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/BTNC_2                            | PPU/vga_control/BTNC_0                   |                1 |              4 |         4.00 |
 |  CLK_IBUF_BUFG              | PPU/CEA2                                          | BTNC_IBUF                                |                2 |              6 |         3.00 |
-|  CLK_IBUF_BUFG              | PPU/tile_pq_tile_id[5]_i_1_n_0                    | BTNC_IBUF                                |                6 |              8 |         1.33 |
-|  CLK_IBUF_BUFG              |                                                   | BTNC_IBUF                                |                5 |              8 |         1.60 |
+|  CLK_IBUF_BUFG              |                                                   | BTNC_IBUF                                |                4 |              8 |         2.00 |
+|  CLK_IBUF_BUFG              | PPU/tile_pq_tile_id[5]_i_1_n_0                    | BTNC_IBUF                                |                5 |              8 |         1.60 |
 |  CLK_IBUF_BUFG              | PPU/vga_control/SPRITE_PQ_FSM_PS_reg[1][0]        | BTNC_IBUF                                |                4 |              8 |         2.00 |
-|  SSG_DISP/CathMod/s_clk_500 |                                                   |                                          |                6 |              9 |         1.50 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/vcount_next                       | PPU/vga_control/vcount_next[9]_i_1_n_0   |                4 |             10 |         2.50 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/vcount_next                       | PPU/vga_control/hcount_next[9]_i_1_n_0   |                4 |             10 |         2.50 |
+|  SSG_DISP/CathMod/s_clk_500 |                                                   |                                          |                5 |              9 |         1.80 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/vcount_next                       | PPU/vga_control/vcount_next[9]_i_1_n_0   |                3 |             10 |         3.33 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/vcount_next                       | PPU/vga_control/hcount_next[9]_i_1_n_0   |                3 |             10 |         3.33 |
 |  CLK_IBUF_BUFG              |                                                   |                                          |                8 |             12 |         1.50 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[3]         | BTNC_IBUF                                |                5 |             12 |         2.40 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/E[0]                              | BTNC_IBUF                                |               12 |             12 |         1.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_0[1]         | BTNC_IBUF                                |                7 |             12 |         1.71 |
-|  clk_50_BUFG                | CPU/OTTER_MEMORY/r_SSEG0                          |                                          |                7 |             12 |         1.71 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_0[3]         | BTNC_IBUF                                |                7 |             12 |         1.71 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_0[0]         | BTNC_IBUF                                |                7 |             12 |         1.71 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_0[2]         | BTNC_IBUF                                |                8 |             12 |         1.50 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_1[1]         | BTNC_IBUF                                |                8 |             12 |         1.50 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_1[2]         | BTNC_IBUF                                |                2 |             12 |         6.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_1[3]         | BTNC_IBUF                                |                7 |             12 |         1.71 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_0[2]            | BTNC_IBUF                                |                2 |             12 |         6.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_1[0]            | BTNC_IBUF                                |                4 |             12 |         3.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_1[1]            | BTNC_IBUF                                |                3 |             12 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_0[0]            | BTNC_IBUF                                |                4 |             12 |         3.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[3]         | BTNC_IBUF                                |                3 |             12 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_0[2]         | BTNC_IBUF                                |                3 |             12 |         4.00 |
 |  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_0[1]         | BTNC_IBUF                                |                6 |             12 |         2.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_0[3]         | BTNC_IBUF                                |                7 |             12 |         1.71 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[0]         | BTNC_IBUF                                |                3 |             12 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_0[0]         | BTNC_IBUF                                |                7 |             12 |         1.71 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[1]         | BTNC_IBUF                                |                3 |             12 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_3_1[0]         | BTNC_IBUF                                |                3 |             12 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_0[2]         | BTNC_IBUF                                |                2 |             12 |         6.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[2]         | BTNC_IBUF                                |                2 |             12 |         6.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[1]         | BTNC_IBUF                                |                7 |             12 |         1.71 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[2]         | BTNC_IBUF                                |                3 |             12 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_0[0]         | BTNC_IBUF                                |                5 |             12 |         2.40 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_0[3]         | BTNC_IBUF                                |                6 |             12 |         2.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_0[3]            | BTNC_IBUF                                |                4 |             12 |         3.00 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/E[0]                              | BTNC_IBUF                                |               12 |             12 |         1.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_0[1]            | BTNC_IBUF                                |                6 |             12 |         2.00 |
+|  clk_50_BUFG                | CPU/OTTER_MEMORY/r_SSEG0                          |                                          |                5 |             12 |         2.40 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_1[3]            | BTNC_IBUF                                |                5 |             12 |         2.40 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[3]_i_1_1[2]            | BTNC_IBUF                                |                4 |             12 |         3.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/reg_pal_bg1[47]_i_4_1[0]         | BTNC_IBUF                                |                2 |             12 |         6.00 |
 |  clk_50_BUFG                | CPU/OTTER_MEMORY/E[0]                             |                                          |               10 |             13 |         1.30 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/TILE_PQ_FSM_PS_reg[1]_0           | BTNC_IBUF                                |                5 |             14 |         2.80 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/TILE_PQ_FSM_PS_reg[1]_0           | BTNC_IBUF                                |                7 |             14 |         2.00 |
+|  clk_50_BUFG                | CPU/OTTER_MEMORY/ioBuffer[15]_i_5_0[0]            |                                          |               11 |             16 |         1.45 |
 |  CLK_IBUF_BUFG              | PPU/sprite_tile_data[15]_i_1_n_0                  | BTNC_IBUF                                |               12 |             16 |         1.33 |
 |  CLK_IBUF_BUFG              | PPU/tile_pq_read_present[15]_i_1_n_0              | BTNC_IBUF                                |               11 |             16 |         1.45 |
-|  clk_50_BUFG                | CPU/OTTER_MEMORY/ioBuffer[15]_i_5_0[0]            |                                          |                9 |             16 |         1.78 |
 |  CLK_IBUF_BUFG              |                                                   | SSG_DISP/CathMod/clear                   |                5 |             20 |         4.00 |
-|  CLK_IBUF_BUFG              | PPU/SPRITE_PQ_FSM_PS[2]_i_1_n_0                   |                                          |               13 |             21 |         1.62 |
 |  CLK_IBUF_BUFG              | PPU/vga_control/hcount_cur[9]_i_1_n_0             | BTNC_IBUF                                |                7 |             22 |         3.14 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/SPRITE_PQ_FSM_PS_reg[0][0]        | BTNC_IBUF                                |                9 |             26 |         2.89 |
-|  CLK_IBUF_BUFG              | PPU/p_5_in                                        | BTNC_IBUF                                |                8 |             26 |         3.25 |
-|  clk_50_BUFG                | CPU/CU_FSM/FSM_sequential_STATE_reg[1]_1          | CPU/CU_FSM/SR[0]                         |               18 |             30 |         1.67 |
-|  clk_50_BUFG                | register_table_reg_r1_0_31_0_5_i_72_n_0           |                                          |               18 |             32 |         1.78 |
-|  clk_50_BUFG                | CPU/OTTER_MEMORY/FSM_sequential_STATE_reg[0]_0[0] | CPU/CU_FSM/SR[0]                         |               17 |             32 |         1.88 |
-|  clk_50_BUFG                | CPU/OTTER_MEMORY/FSM_sequential_STATE_reg[2]_1[0] | CPU/CU_FSM/SR[0]                         |               19 |             32 |         1.68 |
-|  clk_50_BUFG                | CPU/CU_FSM/E[0]                                   | CPU/CU_FSM/SR[0]                         |               25 |             32 |         1.28 |
-|  CLK_IBUF_BUFG              | PPU/y_clamp                                       | BTNC_IBUF                                |               16 |             40 |         2.50 |
+|  CLK_IBUF_BUFG              | PPU/SPRITE_PQ_FSM_PS[2]_i_1_n_0                   |                                          |               12 |             22 |         1.83 |
+|  CLK_IBUF_BUFG              | PPU/p_5_in                                        | BTNC_IBUF                                |               10 |             26 |         2.60 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/SPRITE_PQ_FSM_PS_reg[1]_0[0]      | BTNC_IBUF                                |                6 |             26 |         4.33 |
+|  clk_50_BUFG                | CPU/CU_FSM/FSM_sequential_STATE_reg[1]_1          | CPU/CU_FSM/SR[0]                         |               14 |             30 |         2.14 |
+|  clk_50_BUFG                | CPU/OTTER_MEMORY/FSM_sequential_STATE_reg[0]_0[0] | CPU/CU_FSM/SR[0]                         |               15 |             32 |         2.13 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/vram_reg_0_15_0_0__31_i_2_0      |                                          |                5 |             32 |         6.40 |
+|  clk_50_BUFG                | CPU/OTTER_MEMORY/FSM_sequential_STATE_reg[2]_1[0] | CPU/CU_FSM/SR[0]                         |               21 |             32 |         1.52 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/vram_reg_0_127_16_16_i_12_0      |                                          |                5 |             32 |         6.40 |
+|  clk_50_BUFG                | CPU/CU_FSM/E[0]                                   | CPU/CU_FSM/SR[0]                         |               18 |             32 |         1.78 |
+|  clk_50_BUFG                | register_table_reg_r1_0_31_0_5_i_72_n_0           |                                          |               13 |             32 |         2.46 |
 |  clk_50_BUFG                |                                                   |                                          |               16 |             45 |         2.81 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/vram_reg_0_15_0_0_i_5_0          |                                          |                8 |             52 |         6.50 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_2             |                                          |               22 |             88 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_2               |                                          |               22 |             88 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_0               |                                          |               22 |             88 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_1               |                                          |               22 |             88 |         4.00 |
+|  CLK_IBUF_BUFG              | PPU/y_clamp                                       | BTNC_IBUF                                |               20 |             51 |         2.55 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_0             |                                          |               16 |             64 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_2             |                                          |               16 |             64 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_1               |                                          |               16 |             64 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_1             |                                          |               16 |             64 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_6             |                                          |               17 |             68 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_3             |                                          |               17 |             68 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_3               |                                          |               17 |             68 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_2               |                                          |               17 |             68 |         4.00 |
 |  clk_50_BUFG                | CPU/CU_FSM/fsm2reg_reg_write                      |                                          |               11 |             88 |         8.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_3             |                                          |               22 |             88 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_1             |                                          |               33 |            132 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_0             |                                          |               33 |            132 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_3               |                                          |               33 |            132 |         4.00 |
-|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_4               |                                          |               33 |            132 |         4.00 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/pq_tile_data                      | PPU/vga_control/TILE_PQ_FSM_PS_reg[1]_1  |              194 |            576 |         2.97 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/BTNC_1                            |                                          |              390 |           1016 |         2.61 |
-|  CLK_IBUF_BUFG              | PPU/vga_control/SPRITE_PQ_FSM_PS_reg[0]_0[0]      | BTNC_IBUF                                |              746 |           2048 |         2.75 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_0               |                                          |               27 |            108 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_4             |                                          |               28 |            112 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mstatus[8]_i_1_5             |                                          |               28 |            112 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_5               |                                          |               28 |            112 |         4.00 |
+|  CLK_IBUF_BUFG              | CPU/OTTER_MEMORY/csr_mtvec[7]_i_1_4               |                                          |               28 |            112 |         4.00 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/pq_tile_data                      | PPU/vga_control/TILE_PQ_FSM_PS_reg[1]_1  |              205 |            576 |         2.81 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/BTNC_1                            |                                          |              369 |           1016 |         2.75 |
+|  CLK_IBUF_BUFG              | PPU/vga_control/SPRITE_PQ_FSM_PS_reg[0][0]        | BTNC_IBUF                                |              743 |           2048 |         2.76 |
 +-----------------------------+---------------------------------------------------+------------------------------------------+------------------+----------------+--------------+
 
 

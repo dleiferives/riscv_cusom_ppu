@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2022.1 (win64) Build 3526262 Mon Apr 18 15:48:16 MDT 2022
-| Date             : Tue Mar 14 23:43:42 2023
+| Date             : Wed Mar 15 00:24:07 2023
 | Host             : LAPTOP-KVL0LJ9D running 64-bit major release  (build 9200)
 | Command          : report_power -file OTTER_Wrapper_power_routed.rpt -pb OTTER_Wrapper_power_summary_routed.pb -rpx OTTER_Wrapper_power_routed.rpx
 | Design           : OTTER_Wrapper
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.151        |
+| Total On-Chip Power (W)  | 0.166        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.089        |
+| Dynamic (W)              | 0.103        |
 | Device Static (W)        | 0.062        |
 | Effective TJA (C/W)      | 5.0          |
 | Max Ambient (C)          | 99.2         |
@@ -53,19 +53,19 @@ Table of Contents
 | On-Chip                  | Power (W) | Used     | Available | Utilization (%) |
 +--------------------------+-----------+----------+-----------+-----------------+
 | Clocks                   |     0.014 |        3 |       --- |             --- |
-| Slice Logic              |     0.028 |    15994 |       --- |             --- |
-|   LUT as Logic           |     0.023 |     8645 |     20800 |           41.56 |
-|   LUT as Distributed RAM |     0.003 |     1040 |      9600 |           10.83 |
-|   Register               |    <0.001 |     4384 |     41600 |           10.54 |
-|   CARRY4                 |    <0.001 |      100 |      8150 |            1.23 |
-|   F7/F8 Muxes            |    <0.001 |      273 |     32600 |            0.84 |
+| Slice Logic              |     0.033 |    15998 |       --- |             --- |
+|   LUT as Logic           |     0.026 |     8399 |     20800 |           40.38 |
+|   LUT as Distributed RAM |     0.005 |     1160 |      9600 |           12.08 |
+|   Register               |     0.001 |     4396 |     41600 |           10.57 |
+|   F7/F8 Muxes            |    <0.001 |      404 |     32600 |            1.24 |
+|   CARRY4                 |    <0.001 |      106 |      8150 |            1.30 |
 |   BUFG                   |    <0.001 |        1 |        32 |            3.13 |
 |   Others                 |     0.000 |       23 |       --- |             --- |
-| Signals                  |     0.043 |    12670 |       --- |             --- |
+| Signals                  |     0.052 |    12361 |       --- |             --- |
 | Block RAM                |     0.001 |       16 |        50 |           32.00 |
-| I/O                      |     0.003 |       61 |       106 |           57.55 |
+| I/O                      |     0.004 |       61 |       106 |           57.55 |
 | Static Power             |     0.062 |          |           |                 |
-| Total                    |     0.151 |          |           |                 |
+| Total                    |     0.166 |          |           |                 |
 +--------------------------+-----------+----------+-----------+-----------------+
 
 
@@ -75,7 +75,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       0.950 |     0.097 |       0.091 |      0.006 |       NA    | Unspecified | NA         |
+| Vccint    |       0.950 |     0.111 |       0.105 |      0.006 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.011 |       0.000 |      0.011 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.002 |       0.001 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -144,14 +144,14 @@ Table of Contents
 +------------------+-----------+
 | Name             | Power (W) |
 +------------------+-----------+
-| OTTER_Wrapper    |     0.089 |
-|   CPU            |     0.037 |
+| OTTER_Wrapper    |     0.103 |
+|   CPU            |     0.043 |
 |     CU_FSM       |     0.001 |
-|     OTTER_MEMORY |     0.032 |
+|     OTTER_MEMORY |     0.038 |
 |     PC_          |     0.002 |
 |       REGISTER   |     0.002 |
-|   PPU            |     0.046 |
-|     vga_control  |     0.011 |
+|   PPU            |     0.054 |
+|     vga_control  |     0.014 |
 +------------------+-----------+
 
 

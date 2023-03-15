@@ -1,0 +1,4 @@
+Running: xsim.dir/OTTER_WRAPPER_tb_behav/xsimk.exe -simmode gui -wdb OTTER_WRAPPER_tb_behav.wdb -simrunnum 0 -socket 4368
+Design successfully loaded
+Design Loading Memory Usage: 7160 KB (Peak: 7160 KB)
+Design Loading CPU Usage: 15 ms

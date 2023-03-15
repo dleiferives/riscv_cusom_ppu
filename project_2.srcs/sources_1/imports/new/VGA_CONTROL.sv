@@ -362,10 +362,6 @@ module PictureProccessingUnit(
                    sprite_tile_data <= (((y-y_clamp) & 1) == 0) ? vram[VRAM_OFFSET_TILE_ID+(VRAM_SCALAR_TILE_ID*sprite_pq_tile_id)+((y-y_clamp)>>1)][31:16]:
                                                               vram[VRAM_OFFSET_TILE_ID+(VRAM_SCALAR_TILE_ID*sprite_pq_tile_id)+((y-y_clamp-1)>>1)][15:0];
                                                               SPRITE_PQ_FSM_NS <= SPRITE_PQ_BUFFER_SET;
-                   if ((y-y_clamp) == 8)
-                   begin 
-                    $display("POOP");
-                   end
                 
                end
                SPRITE_PQ_BUFFER_SET: begin
@@ -442,7 +438,7 @@ module PictureProccessingUnit(
             reg_pal_sp1 <= 48'h000_F50_050_0af;
             reg_pal_sp2 <= 48'h000_0A0_0F0_F0F;
         end else begin
-            if (mmio_writable) begin
+            if (mmio_writable && mmio_write_enable) begin
                 case (mmio_address)
                     MMIO_REG_PAL_BG1_0: reg_pal_bg1[47:36] <= mmio_din[11:0];
                     MMIO_REG_PAL_BG1_1: reg_pal_bg1[35:24] <= mmio_din[11:0];
